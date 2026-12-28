@@ -4,39 +4,70 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>John Soltis</title>
+		<title>John Soltis | AI Policy &amp; Machine Learning</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="John Soltis is an AAAS Science and Technology Policy Fellow working on AI, a machine learning scientist, and an astronomer by training." />
+		<meta property="og:title" content="John Soltis | AI Policy &amp; Machine Learning" />
+		<meta property="og:description" content="AI policy fellow, machine learning scientist, and astronomer by training." />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://johnsoltis.github.io/" />
+		<meta property="og:image" content="https://johnsoltis.github.io/images/poster_headshot.jpeg" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<!-- Small additions to the template. Everything else comes from main.css. -->
+		<style>
+			.banner-caption { color: #777; font-size: 0.8em; font-style: italic; margin: 0 0 -1em 0; padding: 0.5em 1.25em 0 1.25em; text-align: right; }
+			.features article .image img { height: auto; }
+			.links { font-size: 0.9em; }
+			.writing { list-style: none; padding-left: 0; }
+			.writing li { border-top: solid 2px #f4f4f4; padding: 1em 0; }
+			.writing li:first-child { border-top: 0; padding-top: 0; }
+			.writing .title { font-weight: 700; }
+			.writing .where { color: #777; display: block; font-size: 0.9em; }
+			.visits { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; margin: 0 0 2.25em 0; }
+			.visits figure { margin: 0; }
+			.visits img { aspect-ratio: 3 / 2; display: block; height: auto; object-fit: cover; width: 100%; }
+			.visits figcaption { font-size: 0.9em; line-height: 1.6; padding-top: 0.75em; }
+			.visits .more { align-items: center; align-self: start; aspect-ratio: 3 / 2; background: #4acaa8; border-radius: 0.35em; box-sizing: border-box; display: flex; padding: 1.5em; }
+			.visits .more figcaption, .visits .more strong { color: #fff; }
+			.visits .more figcaption { font-size: 1em; padding-top: 0; }
+			.group-title { border-bottom: solid 3px #4acaa8; margin: 2.5em 0 1.5em 0; padding-bottom: 0.4em; }
+			#footer .container, #footer ul.copyright { color: #777; }
+			#footer .container { font-size: 0.85em; }
+			#footer details { margin-bottom: 1.5em; }
+			#footer summary { cursor: pointer; }
+			#footer details ul { margin-top: 1em; }
+			@media screen and (max-width: 736px) { .visits { grid-template-columns: 1fr; } .visits .more { aspect-ratio: auto; } }
+		</style>
 	</head>
 	<body class="is-preload">
 
 		<!-- Header -->
 			<section id="header">
 				<header>
-					<span class="image avatar"><img src="images/poster_headshot.jpeg" alt="" /></span> <!-- 19998.jpeg -->
-					<h1 id="logo"><a href="#">John Soltis</a></h1>
-					<p>PhD in Astronomy & Astrophysics<br />
-                    at Johns Hopkins University</p>
+					<span class="image avatar"><img src="images/poster_headshot.jpeg" alt="Headshot of John Soltis" /></span>
+					<h1 id="logo"><a href="#about">John Soltis</a></h1>
+					<p>AI Policy &amp; Machine Learning<br />
+					PhD, Johns Hopkins University</p>
 				</header>
 				<nav id="nav">
 					<ul>
-						<li><a href="#one" class="active">About Me</a></li>
-						<li><a href="#two">Research Projects</a></li>
-						<li><a href="#three">Science & AI Policy Advocacy</a></li>
-						<li><a href="Soltis_CV_Website.pdf">CV</a></li>
+						<li><a href="#about" class="active">About Me</a></li>
+						<li><a href="#policy">Science &amp; AI Policy</a></li>
+						<li><a href="#research">Machine Learning &amp; Research</a></li>
 						<li><a href="Soltis_Resume_Website.pdf">Resume</a></li>
+						<li><a href="Soltis_CV_Website.pdf">Academic CV</a></li>
 					</ul>
 				</nav>
 				<footer>
+					<h4>Contact Me</h4>
 					<ul class="icons">
-                        <h4>Contact Me<h4>
-						<li><a href="https://github.com/johnsoltis" class="icon brands fa-github"><span class="label">Github</span></a></li>
-                        <li><a href="https://www.linkedin.com/in/john-soltis/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-                        <li><a href="https://orcid.org/0000-0002-0104-3593" class="icon brands fa-orcid"><span class="label">ORCID</span></a></li>
 						<li><a href="mailto:jsoltisd@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+						<li><a href="https://www.linkedin.com/in/john-soltis/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://github.com/johnsoltis" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						<li><a href="https://orcid.org/0000-0002-0104-3593" class="icon brands fa-orcid"><span class="label">ORCID</span></a></li>
 					</ul>
 				</footer>
 			</section>
@@ -47,528 +78,191 @@
 				<!-- Main -->
 					<div id="main">
 
-						<!-- One -->
-							<section id="one">
+						<!-- About -->
+							<section id="about">
 								<div class="image main" data-position="center">
-									<img src="images/beaver_island.jpg"  alt="" /></span>
-	 							</div>
+									<img src="images/beaver_island.jpg" alt="A lily-covered lake with a small wooded island on Beaver Island, Michigan" />
+								</div>
+								<p class="banner-caption">An island in a lake on an island in a lake (Beaver Island, MI).</p>
 								<div class="container">
 									<header class="major">
 										<h2>John Soltis</h2>
-										<p>Science & AI Policy Advocate, Machine Learning Scientist, and Galaxy Cluster Cosmologist</p>
+										<p>AI Policy Fellow, Machine Learning Scientist, and Astronomer by Training</p>
 									</header>
-									<p>I am currently an American Association for the Advancement of Science (<a href="https://www.aaas.org/">AAAS</a>) Science and Technology Policy Fellowship Program (<a href="https://www.aaas.org/programs/science-technology-policy-fellowships">STPF</a>) <a href="https://www.aaas.org/ai-stpf-cohort">Legislative Cohort in AI Fellow</a> working in the United States House of Representatives. Previously, I was a <a href="https://www.stsci.edu/stsci-research/fellowships/lasker-fellowship">Lasker Data Science Prize Postdoctoral Fellow</a> at <a href="https://www.stsci.edu/home">Space Telescope Science Institute</a>, researching machine learning applications to astronomy. I defended my PhD in astronomy and astrophysics at Johns Hopkins University in June 2025. My thesis research focused on applying machine learning methods to galaxy cluster cosmology. In the Fall of 2023, I was a <a href="https://www.simonsfoundation.org/flatiron-institute-center-for-computational-astrophysics-pre-doctoral-program">pre-doctoral fellow at the Flatiron Institute</a>. <br> <br>Outside of research, I have served as representative for my department in the <a href="https://studentaffairs.jhu.edu/gro/">GRO</a> and as a <a href="https://md.spacegrant.org">Maryland Space Grant Observatory Fellow</a>. I served as a <a href="https://trujhu.org/">union steward</a> for the graduate students in my department, as well as a Physics and Astronomy Graduate Students Space Telescope Science Institute Liaison, from 2024-2025. <br> <br> I have long history of interest in science policy, and in public policy more generally. I was the Vice President of Science Policy for the Science Policy and Diplomacy Group at Johns Hopkins from 2025-2026. As a member I participated in Congressional Visit Days, published a blog post on the importance of science funding, co-authored a policy brief advocating for reforming immigration policy for advanced STEM degree holders, <a href="https://www.sciencepolicyjournal.org/article_1038126_jspg250104.html"> "International STEM Graduate Students: A Key to Strengthening the American Economy and Building Competitiveness"​</a>, published in <i>Journal of Science Policy and Governance</i>, and I hosted a Science Policy and Consulting Career Panel. I have participated in multiple Congressional Visit Days with other professional societies, including the <a href="https://www.ieee.org/"> IEEE​</a> and the <a href="https://aas.org/"> American Astronomical Society​</a>, where I have advocated for improved science funding and policies to strengthen the scientific workforce. I wrote for the <a href="https://www.mjia.org">Michigan Journal of International Affairs</a> (<a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_c1c2ba6daf274f4e81d407ec2ac0248b.pdf">1</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_4b6e452e350449d596d16b055293cdd5.pdf">2</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_c9c0a15693b14600a33538b3d17d6cca.pdf">3</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_151fca6856b94bc9a6d71f5381959e10.pdf">4</a>) and competed, as well as judged, <a href="https://brrice.edu/home/clubs/debate/">public forum debate</a>. </p>
-								</div>
-							</section>
-
-						<!-- Two -->
-							<section id="two">
-								<div class="container">
-									<h3>Research Projects & Publications</h3>
-									<p>I have worked on a wide variety of research projects, but I have remained consistently interested in data analysis and the interface between theory and data. I enjoy learning new data analysis methods and applying them to interesting problems. I am no stranger to switching research areas or throwing myself into a totally unfamiliar subject area (especially different areas of observational cosmology!), and I think that shows in the list of projects below. I am dedicated to seeing my projects to completion, as demonstrated by the publication list in my CV.</p>
-									<ul class="feature-icons">
-                                        <div class="features">
-                                            <article>
-                                                <a href="#" class="image"><img src="images/Gaia_s_sky_in_colour.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Learning Gaia: Training a Generative AI Model on the Gaia Source Catalog from Data Release 3 (2025-Present)</h4>
-                                                    <p> <a href="https://www.esa.int/Science_Exploration/Space_Science/Gaia ">The Gaia Space Observatory</a> has observed billions of Milky Way stars and other nearby sources. I trained a machine learning model to learn the distribution of positions, velocities, birghtnesses, and colors of these sources using the Gaia source catalog. The aim of this project was to train a generative model that can then simulate Gaia surveys, make informed predictions of missing Gaia observables, and simulate realistic subpopulations of sources given partial information.</p>
-							<p  style="font-size:16px;line-height:2"><b>J. Soltis</b>. "Learning Gaia: A Generative Model Trained on the Gaia Data Release 3 Source Catalog", <i>arXiv e-prints</i>, arXiv:2609.38326, (2026). <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260938326S/abstract">NASA/ADS link</a>.</p>
-							<p  style="font-size:2px;line-height:2"><a href="https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_sky_in_colour2">The map</a> shows the total brightness and colour of stars observed by the European Space Agency (ESA) satellite Gaia in each portion of the sky between July 2014 and May 2016. Credit: Gaia Data Processing and Analysis Consortium (DPAC); A. Moitinho / A. F. Silva / M. Barros / C. Barata, University of Lisbon, Portugal; H. Savietto, Fork Research, Portugal.</p>
-                                                    
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/1e0657_xray_opt.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Estimating Galaxy Cluster Mass Accretion Rates (2022-Present)</h4>
-                                                    <p>As the Universe ages, galaxy clusters grow in mass by incorporating neighboring gas, galaxies, and galaxy clusters. This process can visibly disturb the otherwise relaxed galaxy clusters, and biases measurements of galaxy cluster mass. Unfortunately, mass accretion history is very difficult to measure quantitatively. I developed a deep learning model, using simulated cluster observations from the <a href="https://www.mtng-project.org">MillenniumTNG simulation</a>, that can estimate the mass accretion rate of a galaxy cluster from X-ray and thermal SZ observations. This model also provides uncertainties for those estimates. Interpretability analysis suggests that the model is using a combination of radial profile information in the cluster and cluster asymmetry.</p>
-							<p  style="font-size:16px;line-height:2"><b>J. Soltis</b>, M. Ntampaka, B. Diemer, J. ZuHone, S. Bose, A. M. Delgado, B. Hadzhiyska, C. Hernandez-Aguayo, D. Nagai, H. Trac. “A Multi-Wavelength Technique for Estimating Galaxy Cluster Mass Accretion Rates”, <i>The Astrophysical Journal</i>, 985, 2, 212, 12 pp. (2025). <a href="https://ui.adsabs.harvard.edu/abs/2024arXiv241205370S/abstract">NASA/ADS link</a>.</p>
-							<p  style="font-size:2px;line-height:2"><a href="https://chandra.harvard.edu/photo/2006/1e0657/1e0657_xray_opt.jpg">Image</a> of combined Optical and X-ray observations of two colliding clusters, including the famous "Bullet Cluster". Credit: X-ray: NASA/CXC/CfA/M.Markevitch et al.; Optical: NASA/STScI; Magellan/U.Arizona/D.Clowe et al.</p>
-                                                    
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/abacussummit_dpi192_portrait.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Testing the Robustness of Mass Accretion Histories in Cosmological Simulations (2023-2024)</h4>
-                                                    <p>Cosmological simulations are an extremely powerful tool for studying the Universe. They allow us to numerically probe different cosmological models, astrophysical models, and their interactions. Computational limitations require us to make approximations in our calculations, and these approximations introduce non-physical artifacts into our simulations. Generally, it is difficult to characterize the robustness of cosmological simulations. We can approach this problem, however, by starting with a simplified case. We can simulate scale-free cosmologies, mock-Universes where we expect there to be only one relevant scale. In this scenario, any dimensionless statistic can be rescaled by this one relevant scaling such that it is self-similar. In the case of halo mass accretion histories, what I am interested in, this means that that the halo mass accretion history for a rescaled mass at one time ought to be the same as the halo mass accretion history for the same rescaled mass at another time. When the rescaled mass accretion histories don't converge to the same value, we know the simulation is not robust. Using this concept, I worked with Lehman Garrison at the <a href="https://www.simonsfoundation.org/flatiron/">Flatiron Institute</a> to test robustness by probing the self-similarity of mass accretion histories of dark matter halos in scale-free <a href="https://abacussummit.readthedocs.io/en/latest/abacus.html">Abacus</a> N-body simulations. Similar work has been done on other statistics (e.g., <a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.525.1039M/abstract">Maleubre et. al. 2023</a>). This work was done during my time as a <a href="https://www.simonsfoundation.org/flatiron-institute-center-for-computational-astrophysics-pre-doctoral-program">CCA Pre-doctoral Fellow</a>.</p>
-                                                    <p  style="font-size:16px;line-height:2"><b>J. Soltis</b>, L. Garrison. “Self-Similar Mass Accretion History in Scale-Free Simulations”, <i>Monthly Notices of the Royal Astronomical Society</i>, 532, 2, 1729-1743 (2024). <a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.532.1729S/abstract">NASA/ADS link</a>.</p>
-						    <p  style="font-size:2px;line-height:2"><a href="https://abacussummit.readthedocs.io/en/latest/_images/abacussummit_dpi192_portrait.png">Image</a> from the Abacus Summit suite of simulations. Credit: The AbacusSummit Team. Image compressed into a jpg format, see the original for the full sized image.</p>
-							
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...940...60S/abstract" class="image"><img src="images/Ea3D0fcXYAA21zL.jpeg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Predicting Follow-Up Observations of Galaxy Clusters Using Machine Learning (2021-2022)</h4>
-                                                    <p>Galaxy Cluster observations are expensive and time consuming. With the recently launched X-ray telescope, eROSITA, we will observe an estimated 100,000 clusters. This is roughly a factor of two more than we can estimate with the current state of the art, Chandra. To answer many of the pressing questions in galaxy cluster comsology, we need the longer observation time and finer spatial resolution of Chandra. In this project I developed a machine learning convolutional neural network model, trained on simulations, that could predict morphologically accurate longer duration, noise-free observations of clusters given an eROSITA observations as an input. These predicted observations could then be used to evaluate whether or not to perform a follow-up observation.</p>
-                                                    <p  style="font-size:16px;line-height:2"><b>J. Soltis</b>, M. Ntampaka, J. Wu, J. ZuHone, A. Evrard, A. Farahi, M. Ho, D. Nagai. “A Machine Learning Approach to Enhancing eROSITA Observations”, <i>The Astrophysical Journal</i>, 940, 1, 60, 17 pp. (2022). <a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...940...60S/abstract">NASA/ADS link</a>.</p>
-                                                    <p  style="font-size:2px;line-height:2">The SRG/eROSITA all-sky map as a <a href="https://www.mpe.mpg.de/7540556/news20201210">false colour image</a>. Image credit: MPE/IKI.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...908L...5S/abstract" class="image"><img src="images/eso0844a.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Measuring H<sub>0</sub> using Milky Way Tip of the Red Giant Branch Stars (2019-2020)</h4>
-                                                    <p>Given the current tension between estimates and inferrences of the present-day expansion rate of the Universe, known as the Hubble Constant (H<sub>0</sub>), there is a great deal of interest in supplying independent determinations of its value. In this project we made one such effort by using Tip of the Red Giant Branch (TRGB) stars in the Milky Way. At the tip of the Red Giant Branch stars undergo a rapid change in luminosity, resulting in a visibly discrete break in the luminosity of stars. Measuring the luminosity of this break, using TRGB stars in Milky Way globular clusters and parallaxes to those clusters, we can then estimate distances to more distance populations and then make an estimate of the Hubble Constant. In this project applied a variety of advanced statistical techniques, including constructing Bayesian Hierarchical model to fit the break of Milky Way TRGB field stars, using Hamiltonian Monte Carlo sampling to estimate that break value, and using a Gaussian Kernel Density to isolate the RGB and TRGB stars of our target Milky Way globular clusters.</p>
-                                                    <p  style="font-size:16px;line-height:2"><b>J. Soltis</b>, S. Casertano, A. G. Riess. “The Parallax of Omega Centauri Measured from Gaia EDR3 and a Direct, Geometric Calibration of the Tip of the Red Giant Branch and the Hubble Constant”, <i>The Astrophysical Journal</i>, 908, L5 (2021). <a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...908L...5S/abstract">NASA/ADS link</a>.</p>
-                                                    <p  style="font-size:2px;line-height:2"><a href="https://www.eso.org/public/images/eso0844a/">Image</a> of Omega Centauri, the largest known globular cluster in our galaxy. TRGB stars from Omega Centauri where used in this study. Image credit: ESO.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="https://www.mdpi.com/2072-4292/12/1/166" class="image"><img src="images/Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Early Detection of Wildfires Using Machine Learning (2018-2019)</h4>
-                                                    <p>Early detection of wildfires is critical to managing them and limiting damage. In this project we sought to build machine learning convolutional neural network model that could detect wilfires early using a network of cameras placed throughout the western United States. I monitored outputs, estimated efficiency of its performance, aided in building its training data set, and participated in meetings with collaborators and potential partners.<br />When I was there it was known as <a href="https://fuego.ssl.berkeley.edu/">F.U.E.G.O.</a>, but now the open source work has moved to <a href="https://openclimatetech.org/">Open Climate Tech</a>. They were also recently awarded a grant for the project, as reported <a href="https://vcresearch.berkeley.edu/news/15-million-grant-will-improve-wildfire-spotting-air-and-space">here</a>!</p>
-                                                    <p  style="font-size:16px;line-height:2">K. Govil, M.L. Welch, J.T. Ball, C.R. Pennypacker, "Preliminary Results from a Wildfire Detection System Using Deep Learning on Remote Camera Images", <i>Remote Sensing</i>, 2020, 12, 166. <a href="https://www.mdpi.com/2072-4292/12/1/166">Link</a>.</p>
-                                                    <p  style="font-size:2px;line-height:2"><a href="https://commons.wikimedia.org/wiki/File:Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg">Image</a> courtesy of Mike McMillan/USFS, Public domain, via Wikimedia Commons.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="https://ui.adsabs.harvard.edu/abs/2019PhRvL.122i1301S/abstract" class="image"><img src="images/ann11014a.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Testing Statistical Isotropy with Type Ia Supernovae (2017-2018)</h4>
-                                                    <p>Our Universe is assumed to be statistically isotropic, i.e., the same in all directions given some length scale. This assumption has been tested before and been found to be true, notably in the early Universe using the Cosmic Microwave Background. However, given the current tensions in our cosmological between early and late universe measurements of the Hubble constant and possibly of the clumpiness parameter &sigma;<sub>8</sub>, as well as the poorly understood properties of dark matter and dark energy, it merited investigating whether or not statistical isotropy holds for the late universe. In this project we tested statistical isotropy using type Ia supernovae residuals, a supernovae variant that a well characterized behavior. I constructed a power spectrum, a two-point correlation function in multipole space, and compared that to a bootstrapping of the data to test the significance of a deviation from statical isotropy. We found no significant evidence of anisotropy on large scales, suggesting the cosmological principle holds for the modern universe.</p>
-                                                    <p  style="font-size:16px;line-height:2"><b>J. Soltis</b>, A. Farahi, D. Huterer, C. M. Liberato. “Percent-Level Test of Isotropic Expansion Using Type Ia Supernovae”, <i>Physical Review Letters</i>, 122, 091301 (2019). <a href="https://ui.adsabs.harvard.edu/abs/2019PhRvL.122i1301S/abstract">NASA/ADS link</a>.</p>
-                                                    <p  style="font-size:2px;line-height:2"><a href="https://www.eso.org/public/images/ann11014a/">Image</a> of SN1994D (lower left), a type 1a supernova in galaxy NGC 4526 observed by the Hubble Space Telescope. Image by NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team.</p>
-                                                </div>
-                                            </article>
-                                        </div>
-						<!-- Three -->
-							<section id="three">
-								<div class="container">
-									<h3>Science & AI Policy Advocacy</h3>
-									<p> I strongly believe that scientists need to actively engage in public policy. Our science education and research give us a useful perspective on a variety of issues facing our country, including everything from science research funding to immigration reform. From 2025-2026 I served as the Vice President of Science Policy for the Science Policy and Diplomacy Group at Johns Hopkins. During the same time period I also served as a member of the IEEE AI Policy Committee, and was an interviewer for the MIT Science Policy Review, helping publish an <a href="https://sciencepolicyreview.org/2026/07/on-american-scientific-isolationism/"> interview</a> with AAAS CEO Dr. Sudip Parikh. Below I discuss some of the groups I was a member of and some of the advocacy events I participated in (although more recent events are missing). I have  taken a step back from advocacy efforts to focus on serving my Congressional host office as a AAAS STPF Fellow.</p>
-									<ul class="feature-icons">
-                                        <div class="features">
-                                            <article>
-                                                <a href="#" class="image"><img src="images/SPDG_HILL_DAY_GROUP_1.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Science Policy and Diplomacy Group at Johns Hopkins (SPDG@JH): Vice President of Science Policy, Blog Post, and Congressional Visit Day (June 24, 2025)</h4>
-                                                    <p>SPDG@JH President Brendon Davis, 2024 Hill Day attendee Erin Kavanagh, and I organized a Congressional Visit Day to advocate for robust funding of scientific research and to argue against the extreme proposed budget cuts. We, along with 13 other volunteers from Johns Hopkins, organized into four groups that visited 27 Congressional offices over 3 days. I also published a blog post on this subject, <a href="https://www.jhscipolgroup.org/blog-1/defunding-the-sciences-in-america"> "(DE)FUNDING THE SCIENCES IN AMERICA"​</a>.</p>
-						</div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/IEEE_2025.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Institute of Electrical and Electronics Engineers (IEEE): Congressional Visit Day (April 8-9, 2025)</h4>
-                                                    <p>Michigan members of the <a href="https://www.ieee.org/about/index.html"> IEEE</a> and I visited Senator Gary Peters', Senator Elissa Slotkin's, Representative Tom Barret's, and Representative Haley Stevens' offices to advocate for preserving science funding, reauthorizing the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs, and co-sponsoring the CREATE AI Act and Keep STEM Talent Acts.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/IMG_0137 (1).jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Science Policy and Diplomacy Group at Johns Hopkins (SPDG@JH): Science Policy Coordinator, Policy Brief Co-Author, and Congressional Visit Day (March 20, 2024)</h4>
-                                                    <p>Members of the <a href="https://www.jhscipolgroup.org"> SPDG@JH</a> and I visited 11 congressional offices to advocate for the <a href="https://www.congress.gov/bill/118th-congress/senate-bill/2384"> Keep STEM Talent Act of 2023</a>. The act would remove the green card country cap for advanced STEM degree holding foreign-born graduates of US universities. This would reduce green card application wait times, encouraging these crucially important foreign-born STEM-degree holders to continue contributing to American industries and research institutions. We also published a policy brief on this subject, <a href="https://www.sciencepolicyjournal.org/article_1038126_jspg250104.html"> "International STEM Graduate Students: A Key to Strengthening the American Economy and Building Competitiveness"​</a>, in the <i>Journal of Science Policy and Governance</i>. I recently became a Science Policy Coordinator for the group, and I am excited to organize new congressional visits and events.</p>
-                                                    <p  style="font-size:16px;line-height:2"> B. E. M. Davis, M. Razavi-Mohseni, <b>J. Soltis</b>, H. N. Zhang, E. W. Kavanagh. “International STEM Graduate Students: A Key to Strengthening the American Economy and Building Competitiveness”, <i>Journal of Science Policy & Governance</i>, Vol. 25, Issue 01 (2024). <a href="https://www.sciencepolicyjournal.org/article_1038126_jspg250104.html">Link</a>.</p>
-
-						</div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/IMG_1961.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Institute of Electrical and Electronics Engineers (IEEE): Congressional Visit Day (April 10-11, 2024)</h4>
-                                                    <p>Two Michigan members of the <a href="https://www.ieee.org/about/index.html"> IEEE</a> and I visited Senator Gary Peters', Senator Debbie Stabenow's, Representative Shri Thanedar's, and Representative Haley Stevens' offices to advocate for improved fully funding the CHIPS and Science Act programs, more robust federal investment in science and technology, the <a href="https://www.congress.gov/bill/118th-congress/senate-bill/2714/titles?s=1&r=53">CREATE AI Act</a>, and the <a href="https://www.congress.gov/bill/118th-congress/senate-bill/2384"> Keep STEM Talent Act</a>. We discussed with staffers about the importance of federal investment in research and technology, and about its specific benefits to the state of Michigan. We also discussed how important continued investment in AI research is, and how the CREATE AI Act would give researchers at smaller businesses and universities access to the resources they need to participate in AI research.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-						<a href="#" class="image"><img src="images/IMG_8127.jpeg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>American Astronomical Society (AAS): Congressional Visit Day (April 14-17, 2024)</h4>
-                                                    <p>Members of the <a href="https://aas.org"> AAS</a> and I listened to leaders at NASA, the National Science Foundation, the Department of Energy, and the White House Office of Science and Technology Policy discuss the recent updates about their agencies, difficulties with reduced funding, and the importance of the astronomical research community participating in science policy advocacy. We recieved advice and information on how to advocate effectively to Congress from members of the AAS and current and former Congressional staffers. We then visited 7 Congressional offices, meeting with both Members of Congress and staffers to discuss increasing funding for the NASA Science Mission Directorate and the National Science Foundation to bring them more in line with the goals set by the CHIPS and Science Act.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                        </div>
+									<p>I am a <a href="https://www.aaas.org/programs/science-technology-policy-fellowships">AAAS Science and Technology Policy Fellow</a> in the <a href="https://www.aaas.org/ai-stpf-cohort">Legislative Cohort in AI</a>, working in the United States House of Representatives.</p>
+									<p>Before that, I built machine learning models to study the Universe, most recently as a <a href="https://www.stsci.edu/stsci-research/fellowships/lasker-fellowship">Lasker Data Science Fellow</a> at the <a href="https://www.stsci.edu/home">Space Telescope Science Institute</a>. I earned my PhD in astronomy and astrophysics from Johns Hopkins University in 2025. Astronomy was an excellent proving ground for machine learning: it let me study why my models made the predictions they did, and how uncertain those predictions were.</p>
+									<p>My interest in public policy is older than my interest in galaxy clusters. I competed in, and later judged, <a href="https://brrice.edu/home/clubs/debate/">public forum debate</a>, and as an undergraduate I wrote for the <a href="https://www.mjia.org">Michigan Journal of International Affairs</a> (<a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_c1c2ba6daf274f4e81d407ec2ac0248b.pdf">1</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_4b6e452e350449d596d16b055293cdd5.pdf">2</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_c9c0a15693b14600a33538b3d17d6cca.pdf">3</a>, <a href="https://1323ac3e-aeb4-204f-3b32-357f8fc6b65f.filesusr.com/ugd/6c1717_151fca6856b94bc9a6d71f5381959e10.pdf">4</a>). At Johns Hopkins I was a <a href="https://trujhu.org/">union steward</a>, my department's representative to the <a href="https://studentaffairs.jhu.edu/gro/">Graduate Representative Organization</a>, and a <a href="https://md.spacegrant.org">Maryland Space Grant Observatory Fellow</a>, which meant hosting open houses and teaching people to use the telescope.</p>
+									<ul class="actions">
+										<li><a href="#policy" class="button scrolly">Policy work</a></li>
+										<li><a href="#research" class="button scrolly">Machine learning &amp; research</a></li>
 									</ul>
 								</div>
 							</section>
 
-                            <!-- Three -->
-                            <!--    <section id="three">
-                                    <div class="container">
-                                        <h3>CV</h3>
-                                        <p>Integer eu ante ornare amet commetus vestibulum blandit integer in curae ac faucibus integer non. Adipiscing cubilia elementum integer. Integer eu ante ornare amet commetus.</p>
-                                        <div class="features">
-                                            <article>
-                                                <a href="#" class="image"><img src="images/pic01.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Possibly broke spacetime</h4>
-                                                    <p>Integer eu ante ornare amet commetus vestibulum blandit integer in curae ac faucibus integer adipiscing ornare amet.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/pic02.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Terraformed a small moon</h4>
-                                                    <p>Integer eu ante ornare amet commetus vestibulum blandit integer in curae ac faucibus integer adipiscing ornare amet.</p>
-                                                </div>
-                                            </article>
-                                            <article>
-                                                <a href="#" class="image"><img src="images/pic03.jpg" alt="" /></a>
-                                                <div class="inner">
-                                                    <h4>Snapped dark matter in the wild</h4>
-                                                    <p>Integer eu ante ornare amet commetus vestibulum blandit integer in curae ac faucibus integer adipiscing ornare amet.</p>
-                                                </div>
-                                            </article>
-                                        </div>
-                                    </div>
-                                </section> -->
-                            
-						<!-- Five -->
-						<!--
-							<section id="five">
+						<!-- Policy -->
+							<section id="policy">
 								<div class="container">
-									<h3>Elements</h3>
+									<h3>Science &amp; AI Policy</h3>
+									<p>I believe that scientists need to actively engage in public policy. Our education and research give us a useful perspective on issues ranging from AI to research funding to immigration reform.</p>
+									<ul>
+										<li><strong>Executive Editor, <a href="https://sciencepolicyreview.org/">MIT Science Policy Review</a></strong> (2025&ndash;present). I manage three teams of interviewers, from choosing interviewees to editing the final transcripts.</li>
+										<li><strong>Member, IEEE AI Policy Committee</strong> (2025&ndash;2026). I helped draft responses to information requests from Senators and the Department of Energy.</li>
+										<li><strong>Vice President of Science Policy, <a href="https://www.jhscipolgroup.org">Johns Hopkins Science Policy and Diplomacy Group</a></strong> (2025&ndash;2026). I helped organize and train groups to meet with Congress and the Maryland Assembly, and hosted a panel on careers in science policy and consulting.</li>
+									</ul>
 
-									<section>
-										<h4>Text</h4>
-										<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-										This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-										This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-										<hr />
-										<header>
-											<h4>Heading with a Subtitle</h4>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<header>
-											<h5>Heading with a Subtitle</h5>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<hr />
-										<h2>Heading Level 2</h2>
-										<h3>Heading Level 3</h3>
-										<h4>Heading Level 4</h4>
-										<h5>Heading Level 5</h5>
-										<h6>Heading Level 6</h6>
-										<hr />
-										<h5>Blockquote</h5>
-										<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-										<h5>Preformatted</h5>
-										<pre><code>i = 0;
+									<h4 class="group-title">Policy Writing</h4>
+									<ul class="writing">
+										<li>
+											<a class="title" href="https://arxiv.org/abs/2607.20836">How to Craft the Right Language AI Policy For Your Research Group (Some Assembly Required)</a>
+											<span class="where">Co-author, arXiv preprint, 2026</span>
+											There is no single correct AI policy for a research group. We offer a framework for writing one that fits a group's own values and mission.
+										</li>
+										<li>
+											<a class="title" href="https://sciencepolicyreview.org/2026/07/on-american-scientific-isolationism/">On American Scientific Isolationism: A Conversation with Dr. Sudip Parikh, CEO of AAAS</a>
+											<span class="where">Interviewer and co-author, MIT Science Policy Review, 2026</span>
+										</li>
+										<li>
+											<a class="title" href="https://www.sciencepolicyjournal.org/article_1038126_jspg250104.html">International STEM Graduate Students: A Key to Strengthening the American Economy and Building Competitiveness</a>
+											<span class="where">Co-author, Journal of Science Policy and Governance, 2024</span>
+											A policy brief on reforming immigration policy for people who earn advanced STEM degrees in the United States.
+										</li>
+										<li>
+											<a class="title" href="https://www.jhscipolgroup.org/blog-1/defunding-the-sciences-in-america">(De)Funding the Sciences in America</a>
+											<span class="where">Author, Johns Hopkins Science Policy and Diplomacy Group blog, 2025</span>
+										</li>
+									</ul>
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
-
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-									</section>
-
-									<section>
-										<h4>Lists</h4>
-										<div class="row">
-											<div class="col-6 col-12-xsmall">
-												<h5>Unordered</h5>
-												<ul>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-												<h5>Alternate</h5>
-												<ul class="alt">
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<h5>Ordered</h5>
-												<ol>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ol>
-												<h5>Icons</h5>
-												<ul class="icons">
-													<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-													<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-													<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-													<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-													<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-													<li><a href="#" class="icon brands fa-tumblr"><span class="label">Tumblr</span></a></li>
-												</ul>
-											</div>
-										</div>
-										<h5>Actions</h5>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Default</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Default</a></li>
-										</ul>
-										<ul class="actions small">
-											<li><a href="#" class="button primary small">Small</a></li>
-											<li><a href="#" class="button small">Small</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<div class="row">
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary">Default</a></li>
-													<li><a href="#" class="button">Default</a></li>
-													<li><a href="#" class="button alt">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6 col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small">Small</a></li>
-													<li><a href="#" class="button small">Small</a></li>
-													<li><a href="#" class="button alt small">Small</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary fit">Default</a></li>
-													<li><a href="#" class="button fit">Default</a></li>
-													<li><a href="#" class="button alt fit">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small fit">Small</a></li>
-													<li><a href="#" class="button small fit">Small</a></li>
-													<li><a href="#" class="button alt small fit">Small</a></li>
-												</ul>
-											</div>
-										</div>
-									</section>
-
-									<section>
-										<h4>Table</h4>
-										<h5>Default</h5>
-										<div class="table-wrapper">
-											<table>
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
-
-										<h5>Alternate</h5>
-										<div class="table-wrapper">
-											<table class="alt">
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
-									</section>
-
-									<section>
-										<h4>Buttons</h4>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Primary</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Alternate</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary large">Large</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<ul class="actions fit">
-											<li><a href="#" class="button primary fit">Fit</a></li>
-											<li><a href="#" class="button fit">Fit</a></li>
-											<li><a href="#" class="button alt fit">Fit</a></li>
-										</ul>
-										<ul class="actions fit small">
-											<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-											<li><a href="#" class="button fit small">Fit + Small</a></li>
-											<li><a href="#" class="button alt fit small">Fit + Small</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button alt icon solid fa-check">Icon</a></li>
-										</ul>
-										<ul class="actions">
-											<li><span class="button primary disabled">Primary</span></li>
-											<li><span class="button disabled">Default</span></li>
-											<li><span class="button alt disabled">Alternate</span></li>
-										</ul>
-									</section>
-
-									<section>
-										<h4>Form</h4>
-										<form method="post" action="#">
-											<div class="row gtr-uniform">
-												<div class="col-6 col-12-xsmall">
-													<input type="text" name="demo-name" id="demo-name" value="" placeholder="Name" />
-												</div>
-												<div class="col-6 col-12-xsmall">
-													<input type="email" name="demo-email" id="demo-email" value="" placeholder="Email" />
-												</div>
-												<div class="col-12">
-													<select name="demo-category" id="demo-category">
-														<option value="">- Category -</option>
-														<option value="1">Manufacturing</option>
-														<option value="1">Shipping</option>
-														<option value="1">Administration</option>
-														<option value="1">Human Resources</option>
-													</select>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-													<label for="demo-priority-low">Low Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-normal" name="demo-priority">
-													<label for="demo-priority-normal">Normal Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-high" name="demo-priority">
-													<label for="demo-priority-high">High Priority</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-copy" name="demo-copy">
-													<label for="demo-copy">Email me a copy of this message</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-human" name="demo-human" checked>
-													<label for="demo-human">I am a human and not a robot</label>
-												</div>
-												<div class="col-12">
-													<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-												</div>
-												<div class="col-12">
-													<ul class="actions">
-														<li><input type="submit" value="Send Message" /></li>
-														<li><input type="reset" value="Reset" class="alt" /></li>
-													</ul>
-												</div>
-											</div>
-										</form>
-									</section>
-
-									<section>
-										<h4>Image</h4>
-										<h5>Fit</h5>
-										<span class="image fit"><img src="images/banner.jpg" alt="" /></span>
-										<div class="box alt">
-											<div class="row gtr-50 gtr-uniform">
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-											</div>
-										</div>
-										<h5>Left &amp; Right</h5>
-										<p><span class="image left"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-										<p><span class="image right"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-									</section>
-
+									<h4 class="group-title">On the Hill, 2024&ndash;2026</h4>
+									<p>Before my fellowship, I took part in six Congressional Visit Days with three organizations. I have since stepped back from advocacy to focus on serving my Congressional host office.</p>
+									<div class="visits">
+										<figure class="more">
+											<figcaption><strong>Johns Hopkins, 2026</strong><br />I helped organize and train groups for a Congressional Visit Day and for meetings with members of the Maryland Assembly.</figcaption>
+										</figure>
+										<figure>
+											<img src="images/SPDG_HILL_DAY_GROUP_1.jpg" width="1000" height="865" loading="lazy" alt="Four members of the Johns Hopkins delegation in front of the U.S. Capitol" />
+											<figcaption><strong>Johns Hopkins, June 2025</strong><br />I organized this visit with Brendon Davis and Erin Kavanagh. Sixteen of us visited 27 offices over three days to support research funding.</figcaption>
+										</figure>
+										<figure>
+											<img src="images/IEEE_2025.jpg" width="1000" height="582" loading="lazy" alt="Michigan IEEE members outside a Congressional office" />
+											<figcaption><strong>IEEE, April 2025</strong><br />With other Michigan members, I discussed science funding, small business research programs, AI research, and the STEM workforce.</figcaption>
+										</figure>
+										<figure>
+											<img src="images/IMG_8127.jpeg" style="object-position: top;" width="1000" height="750" loading="lazy" alt="Three American Astronomical Society members outside a Congressional office" />
+											<figcaption><strong>American Astronomical Society, April 2024</strong><br />We visited seven offices to discuss funding for NASA science and the National Science Foundation.</figcaption>
+										</figure>
+										<figure>
+											<img src="images/IMG_1961.jpg" width="1000" height="799" loading="lazy" alt="Three Michigan IEEE members in the Hart Senate Office Building" />
+											<figcaption><strong>IEEE, April 2024</strong><br />We discussed federal research investment and giving universities and small businesses access to the resources AI research requires.</figcaption>
+										</figure>
+										<figure>
+											<img src="images/IMG_0137%20(1).jpg" width="1000" height="750" loading="lazy" alt="Seven members of the Johns Hopkins delegation in front of the U.S. Capitol" />
+											<figcaption><strong>Johns Hopkins, March 2024</strong><br />We visited 11 offices to discuss green card backlogs for people with advanced STEM degrees, the subject of our policy brief.</figcaption>
+										</figure>
+									</div>
 								</div>
 							</section>
-						-->
+
+						<!-- Research -->
+							<section id="research">
+								<div class="container">
+									<h3>Machine Learning &amp; Research</h3>
+									<p>I am no stranger to switching research areas or throwing myself into a totally unfamiliar subject. The common thread is learning new data analysis methods and applying them to interesting problems, which is how one person ends up working on star catalogs, galaxy clusters, and wildfires. My <a href="Soltis_CV_Website.pdf">CV</a> has the full publication list.</p>
+									<p><strong>Tools:</strong> Python (PyTorch, TensorFlow, scikit-learn, NumPy)<br />
+									<strong>Methods:</strong> deep learning, generative models, uncertainty quantification, Bayesian analysis, AI interpretability</p>
+
+									<h4 class="group-title">Machine Learning</h4>
+									<div class="features">
+										<article>
+											<span class="image"><img src="images/Gaia_s_sky_in_colour.jpg" width="1000" height="630" loading="lazy" alt="Gaia's all-sky map of the Milky Way and neighboring galaxies" /></span>
+											<div class="inner">
+												<h4>A Generative Model of the Milky Way (2025&ndash;2026)</h4>
+												<p>The <a href="https://www.esa.int/Science_Exploration/Space_Science/Gaia">Gaia satellite</a> has observed nearly two billion stars and other sources, but many are missing measurements. I trained a generative AI model on about 579 million of them. It can simulate realistic large-scale surveys of the Milky Way and estimate missing brightness data. It struggles with small, distinct groups of stars such as Omega Centauri, the same star cluster I once used to measure the expansion of the Universe (see below).</p>
+												<p class="links"><a href="https://arxiv.org/abs/2609.38326">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/johnsoltis/Learning_Gaia">Code</a></p>
+											</div>
+										</article>
+										<article>
+											<span class="image"><img src="images/1e0657_xray_opt.jpg" width="720" height="520" loading="lazy" alt="Optical and X-ray image of two colliding galaxy clusters, including the Bullet Cluster" /></span>
+											<div class="inner">
+												<h4>How Fast Do Galaxy Clusters Grow? (2022&ndash;2025)</h4>
+												<p>Galaxy clusters grow by pulling in gas, galaxies, and even other clusters, but we only ever see a snapshot of that process. I built a deep learning model, trained on the <a href="https://www.mtng-project.org">MillenniumTNG</a> simulation, that estimates a cluster's growth rate from X-ray and microwave observations and reports its own uncertainty. It cut the median error from 39% to 22% compared with a non-ML method. I also examined what the model was relying on: both the cluster's overall profile and its asymmetry.</p>
+												<p class="links"><a href="https://ui.adsabs.harvard.edu/abs/2024arXiv241205370S/abstract">Paper</a> (<i>The Astrophysical Journal</i>, 2025)</p>
+											</div>
+										</article>
+										<article>
+											<span class="image"><img src="images/Ea3D0fcXYAA21zL.jpeg" width="1000" height="508" loading="lazy" alt="False-color eROSITA X-ray map of the whole sky" /></span>
+											<div class="inner">
+												<h4>Predicting Better Telescope Images (2021&ndash;2022)</h4>
+												<p>Long X-ray observations are expensive, so astronomers have to choose which galaxy clusters deserve a second look. I designed a neural network, trained on simulations, that takes a short, noisy observation and predicts what a longer, noise-free one would show. It was up to four times more accurate on key shape statistics than a non-ML method.</p>
+												<p class="links"><a href="https://ui.adsabs.harvard.edu/abs/2022ApJ...940...60S/abstract">Paper</a> (<i>The Astrophysical Journal</i>, 2022)</p>
+											</div>
+										</article>
+										<article>
+											<span class="image"><img src="images/Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg" width="612" height="408" loading="lazy" alt="Burnout operations at night on the Mangum Fire" /></span>
+											<div class="inner">
+												<h4>Spotting Wildfires Early (2018&ndash;2019)</h4>
+												<p>Catching a wildfire early limits the damage it does. At Lawrence Berkeley National Laboratory, I worked on a neural network that looks for fires using a network of cameras across the western United States. I helped build its training data, monitored its output, estimated how well it performed, and met with collaborators and potential partners. The open source work continues at <a href="https://openclimatetech.org/">Open Climate Tech</a>.</p>
+												<p class="links"><a href="https://www.mdpi.com/2072-4292/12/1/166">Paper from the project team</a> (<i>Remote Sensing</i>, 2020)</p>
+											</div>
+										</article>
+									</div>
+
+									<h4 class="group-title">Cosmology &amp; Statistics</h4>
+									<div class="features">
+										<article>
+											<span class="image"><img src="images/abacussummit_dpi192_portrait.jpg" width="1000" height="1023" loading="lazy" alt="Visualization of matter in an AbacusSummit cosmological simulation" /></span>
+											<div class="inner">
+												<h4>When Can You Trust a Simulation? (2023&ndash;2024)</h4>
+												<p>Every simulation of the Universe makes approximations, because no computer can track everything. The question is where those approximations start to matter. As a <a href="https://www.simonsfoundation.org/flatiron-institute-center-for-computational-astrophysics-pre-doctoral-program">pre-doctoral fellow</a> at the <a href="https://www.simonsfoundation.org/flatiron/">Flatiron Institute</a>, I worked with Lehman Garrison on simplified universes where growth should look the same at every scale. Wherever it doesn't, we know the simulation can't be trusted.</p>
+												<p class="links"><a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.532.1729S/abstract">Paper</a> (<i>Monthly Notices of the Royal Astronomical Society</i>, 2024)</p>
+											</div>
+										</article>
+										<article>
+											<span class="image"><img src="images/eso0844a.jpg" width="1000" height="941" loading="lazy" alt="The globular star cluster Omega Centauri" /></span>
+											<div class="inner">
+												<h4>Measuring the Expansion of the Universe (2019&ndash;2020)</h4>
+												<p>Different measurements of how fast the Universe is expanding disagree, so independent ones are valuable. Within about two weeks of a major Gaia data release, we used roughly 67,000 stars to measure the distance to Omega Centauri, and used that distance to make a new estimate of the expansion rate.</p>
+												<p class="links"><a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...908L...5S/abstract">Paper</a> (<i>The Astrophysical Journal Letters</i>, 2021)</p>
+											</div>
+										</article>
+										<article>
+											<span class="image"><img src="images/ann11014a.jpg" width="1000" height="1000" loading="lazy" alt="Supernova 1994D at the edge of the galaxy NGC 4526" /></span>
+											<div class="inner">
+												<h4>Is the Universe the Same in Every Direction? (2017&ndash;2018)</h4>
+												<p>Cosmologists generally assume so. As an undergraduate at the University of Michigan, I tested that assumption using exploding stars called type Ia supernovae. We found no significant evidence against it on large scales, which is good news for cosmologists.</p>
+												<p class="links"><a href="https://ui.adsabs.harvard.edu/abs/2019PhRvL.122i1301S/abstract">Paper</a> (<i>Physical Review Letters</i>, 2019)</p>
+											</div>
+										</article>
+									</div>
+								</div>
+							</section>
 
 					</div>
 
 				<!-- Footer -->
 					<section id="footer">
 						<div class="container">
+							<details>
+								<summary>Image credits</summary>
+								<ul>
+									<li><i>Headshot.</i> Credit: Christina Lindberg.</li>
+									<li><i>Banner.</i> Beaver Island, MI. Credit: John Soltis.</li>
+									<li><i>Johns Hopkins, 2025.</i> Members of the June 24th delegation. Left to right: Berk, Arleth, John, Davell.</li>
+									<li><i>IEEE, 2025.</i> The Michigan team in front of Rep. Tom Barrett's office.</li>
+									<li><i>American Astronomical Society, 2024.</i> The Midwest team in front of Rep. Debbie Dingell's office. Left to right: Emma, Kate, John.</li>
+									<li><i>IEEE, 2024.</i> The Michigan team in the Hart Senate Building. Left to right: Sneha, Gregory, John.</li>
+									<li><i>Johns Hopkins, 2024.</i> In front of the Capitol. Left to right: Brendon, Parsa, Milad, Erin, Vivian, Ranjitha, John.</li>
+									<li><i>Milky Way.</i> <a href="https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_sky_in_colour2">Map</a> of the total brightness and colour of stars observed by the ESA satellite Gaia between July 2014 and May 2016. Credit: Gaia Data Processing and Analysis Consortium (DPAC); A. Moitinho / A. F. Silva / M. Barros / C. Barata, University of Lisbon, Portugal; H. Savietto, Fork Research, Portugal.</li>
+									<li><i>Galaxy clusters.</i> <a href="https://chandra.harvard.edu/photo/2006/1e0657/1e0657_xray_opt.jpg">Combined optical and X-ray image</a> of two colliding clusters, including the "Bullet Cluster". Credit: X-ray: NASA/CXC/CfA/M.Markevitch et al.; Optical: NASA/STScI; Magellan/U.Arizona/D.Clowe et al.</li>
+									<li><i>X-ray sky.</i> The SRG/eROSITA all-sky map as a <a href="https://www.mpe.mpg.de/7540556/news20201210">false colour image</a>. Credit: MPE/IKI.</li>
+									<li><i>Wildfire.</i> <a href="https://commons.wikimedia.org/wiki/File:Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg">Image</a> courtesy of Mike McMillan/USFS, public domain, via Wikimedia Commons.</li>
+									<li><i>Simulation.</i> <a href="https://abacussummit.readthedocs.io/en/latest/_images/abacussummit_dpi192_portrait.png">Image</a> from the AbacusSummit suite of simulations, compressed. Credit: The AbacusSummit Team.</li>
+									<li><i>Omega Centauri.</i> <a href="https://www.eso.org/public/images/eso0844a/">Image</a> of the largest known globular cluster in our galaxy. Credit: ESO.</li>
+									<li><i>Supernova.</i> <a href="https://www.eso.org/public/images/ann11014a/">Image</a> of SN1994D (lower left), a type Ia supernova in galaxy NGC 4526. Credit: NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team.</li>
+								</ul>
+							</details>
+							<p>All views expressed here are my own.</p>
 							<ul class="copyright">
-                                <p style="font-size:8px;line-height:2">Images in order of appearance
-                                <br /><i>Profile Image.</i> Headshot. Credit: Christina Lindberg.
-                                <br /><i>Banner Image.</i> Picture of an island in a lake on an island in a lake (Beaver Island, MI). Credit: Me.
-								<br /><i>Learning Gaia Project Image.</i> <a href="https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_sky_in_colour2">Map</a> shows the total brightness and colour of stars observed by the European Space Agency (ESA) satellite Gaia in each portion of the sky between July 2014 and May 2016. Credit: Gaia Data Processing and Analysis Consortium (DPAC); A. Moitinho / A. F. Silva / M. Barros / C. Barata, University of Lisbon, Portugal; H. Savietto, Fork Research, Portugal.
-                                <br /><i>Mass Accretion Project Image.</i> <a href="https://chandra.harvard.edu/photo/2006/1e0657/1e0657_xray_opt.jpg">Image</a> of combined Optical and X-ray observations of two colliding clusters, including the famous "Bullet Cluster". Credit: X-ray: NASA/CXC/CfA/M.Markevitch et al.; Optical: NASA/STScI; Magellan/U.Arizona/D.Clowe et al.
-                                <br /><i>Simulation Robustness Project Image.</i> <a href="https://abacussummit.readthedocs.io/en/latest/_images/abacussummit_dpi192_portrait.png">Image</a> from the Abacus Summit suite of simulations. Credit: The AbacusSummit Team. Image compressed into a jpg format, see the original for the full sized image.
-                                <br /><i>Follow-up Observation Project Image.</i> The SRG/eROSITA all-sky map as a <a href="https://www.mpe.mpg.de/7540556/news20201210">false colour image</a>. Image credit: MPE/IKI.
-                                <br /><i>TRGB Project Image.</i> <a href="https://www.eso.org/public/images/eso0844a/">Image</a> of Omega Centauri, the largest known globular cluster in our galaxy. TRGB stars from Omega Centauri where used in this study. Image credit: ESO.
-                                <br /><i>Wildfire Project Image.</i> <a href="https://commons.wikimedia.org/wiki/File:Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg">Image</a> courtesy of Mike McMillan/USFS, Public domain, via Wikimedia Commons.
-                                <br /><i>Isotropy Project Image.</i> <a href="https://www.eso.org/public/images/ann11014a/">Image</a> of SN1994D (lower left), a type 1a supernova in galaxy NGC 4526 observed by the Hubble Space Telescope. Image by NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team.
-                                <br /><i> SPDG 2025 Image.</i> Members of the Tuesday, June 24th, delegation of the SPDG@JH 2025 Hillday. Left to Right: Berk, Arleth, Myself, Davell.
-				<br /><i> IEEE 2025 Image.</i> Picture of the 2025 Michigan IEEE CVD team in front of Rep. Tom Barret's office.
-				<br /><i> JHSPDG Image.</i> Picture of the JHSPDG Keep STEM Talent Act of 2023 CVD team in front of the Capitol. Left to Right: Brendon, Parsa, Milad, Erin, Vivian, Ranjitha, Myself.
-                                <br /><i> IEEE 2024 Image.</i> Picture of the 2024 Michigan IEEE CVD team in the Hart Senate Building. Left to Right: Sneha, Gregory, Myself.
-                                <br /><i> AAS Image.</i> Picture of the Midwest team from the AAS CVD in front of Representative Debbie Dingell's office. Left to Right: Emma, Kate, Myself.</p>
-                                <li>&copy; John Soltis. All rights reserved. Last Updated: 11/02/2026. </li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+								<li>&copy; John Soltis. All rights reserved.</li><li>Last updated: 12/28/2026</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</section>
@@ -586,6 +280,3 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 
 	</body>
 </html>
-
-
-
